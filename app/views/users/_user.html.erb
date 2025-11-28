@@ -1,0 +1,18 @@
+<div id="<%= dom_id user %>">
+  <p>
+    <strong>Name:</strong>
+    <%= user.name %>
+  </p>
+
+  <p>
+    <strong>Email:</strong>
+    <%= user.email %>
+  </p>
+
+  <h3>Microposts:</h3>
+  <ul>
+    <% user.microposts.each do |micropost| %>
+      <li><%= micropost.context %></li>
+    <% end %>
+  </ul>
+</div>
